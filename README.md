@@ -8,6 +8,7 @@ Posicionamento principal continua sendo Blue Team/SOC. Este repositório existe 
 
 - [Reconhecimento passivo](reconhecimento-passivo/README.md): o que dá para saber de um domínio sem tocar nele, com WHOIS, DNS, DNSDumpster, crt.sh e Shodan. Baseado na sala Passive Reconnaissance do TryHackMe, trilha Jr Penetration Tester.
 - [Reconhecimento ativo](reconhecimento-ativo/README.md): quando você encosta no alvo, com ping, traceroute, banners e Nmap, e o que a defesa enxerga disso. Baseado na sala Active Reconnaissance do TryHackMe.
+- [Caminhando por uma aplicação](caminhando-por-uma-aplicacao/README.md): exploração manual com DevTools, comentário no código-fonte, conteúdo premium escondido só no cliente, depurador contra código ofuscado e vazamento em resposta AJAX. Baseado na sala Walking an Application do TryHackMe.
 
 ## Regras deste repositório
 
