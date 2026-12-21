@@ -65,7 +65,3 @@ A exploração manual de aplicação web se relaciona com a tática **Reconnaiss
 - DevTools é ferramenta de segurança: Elements, Sources com depurador e Network contam a história que a interface tenta resumir.
 - Para defesa, o conserto é no servidor: autorização antes de entregar, resposta de API mínima e nenhum segredo em comentário ou campo oculto.
 
-## Próximos passos
-
-- Avançar na trilha Jr Penetration Tester para enumeração e exploração de serviços web.
-- Reproduzir a leitura defensiva no meu lab: registrar requisições de uma aplicação de teste e pensar quais acessos gerariam alerta útil.
